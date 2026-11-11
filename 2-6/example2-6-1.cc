@@ -98,3 +98,5 @@ int main(void){
     Balanced_Accuracy = ((TP/(TP+FN)) + (TN/(TN+FP))) / 2;
     cout << Balanced_Accuracy << endl;
 }
+
+// Balanced_Accuracyを表示させられなかった。
