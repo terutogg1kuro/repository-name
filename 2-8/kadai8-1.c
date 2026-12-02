@@ -23,7 +23,7 @@ int main(void){
     sum = 0.0;
     for(int i = 0; i < loop; i++){
         for(int j = 0; i < loop; i++){
-            sum += (a[j] / b[j]) * (c[j] / d[j]);
+            sum += (a[j] * invb[j]) * (c[j] * invd[j]);
         }
     }
     end = clock();
