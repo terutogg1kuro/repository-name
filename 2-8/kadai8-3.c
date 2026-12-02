@@ -22,4 +22,13 @@ int main(void){
     printf("time: %f\n",(double)(end-start)/CLOCKS_PER_SEC);
 
     start = clock();
+    for(int i = 0; i < loop; i++){
+        z[0] = x[0];
+        for(int j = 1; j < N; j++){
+            z[j] = z[j-1] + x[j];
+        }
+    }
+    end = clock();
+    printf("time: %f\n",(double)(end-start)/CLOCKS_PER_SEC);
+    return 0;
 }
